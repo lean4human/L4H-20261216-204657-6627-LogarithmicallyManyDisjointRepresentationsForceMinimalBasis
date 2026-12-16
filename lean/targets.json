@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-204657-6627-LogarithmicallyManyDisjointRepresentationsForceMinimalBasis",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "347590e3995ec7e798b5fb05c1efc6ceb741c8bcb2c4c26655cba3534168af7a",
+      "source": {
+        "revision": "c03405b316a2201dd5d68d99588722ff49c00f7d",
+        "path": "README.md",
+        "sha256": "8698d41127682a3e2678ac2767c6fb97a1fdb5a55bcb5f508afaaee559a13860",
+        "authors": [
+          "Paul Erdős",
+          "Melvyn B. Nathanson"
+        ],
+        "locator": "Section 3, Open Problems, item 3, printed and PDF p. 8, the question on a sufficiently large logarithmic constant for orders above two.",
+        "prior_credit": "Erdős and Nathanson gave the positive order-two result in 1979 for a sufficiently large logarithmic constant. Turturean's 2026 theorem addresses the indexed version, which counts all representations with up to the given number of terms."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $h>2$, does there exist a real constant $c_h>0$ such that every asymptotic basis $A$ of order $h$ satisfying $f_A(n)\\ge c_h\\log n$ for all sufficiently large $n$ contains a minimal asymptotic basis of order $h$?",
+          "title": "Minimal asymptotic bases from a logarithmic bound on disjoint representations",
+          "value": "The target makes the universal choice of basis follow the choice of a constant for each order. Its witnesses measure how many representations can be chosen with disjoint sets of summand values."
+        },
+        "zh": {
+          "statement": "对每个整数 $h>2$，是否存在实数常数 $c_h>0$，使得任意 $h$ 阶渐近加法基 $A$，只要对所有充分大的 $n$ 都有 $f_A(n)\\ge c_h\\log n$，就必含一个 $h$ 阶极小渐近加法基？",
+          "title": "由互不相交表示数的对数下界保证极小渐近加法基",
+          "value": "目标明确了量词顺序。先为每个阶数选择常数，再对该阶的所有渐近加法基应用这个常数。下界由一族所用数值两两不相交的表示见证。"
+        }
+      }
+    }
+  }
 }
